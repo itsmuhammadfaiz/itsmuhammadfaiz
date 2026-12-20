@@ -1,110 +1,127 @@
 # Muhammad Faiz
 
-### Computer Engineering Student | IoT • Embedded Systems • Electronics
+<div align="center">
 
-Building at the intersection of hardware and software.
+### IoT & Embedded Systems Enthusiast
 
-I'm a Computer Engineering student at **Universitas Brawijaya**, Indonesia, with a strong interest in developing practical engineering solutions through hardware and software integration.
+**Computer Engineering Student at Universitas Brawijaya**
 
-My interests include **Internet of Things (IoT), Embedded Systems, Electronics, and Firmware Development**. I enjoy experimenting with microcontrollers, integrating sensors, designing digital systems, and turning ideas into functional prototypes.
+![Profile Views](https://komarev.com/ghpvc/?username=itsmuhammadfaiz&color=0e75b6&style=flat)
 
-Saya percaya bahwa proses engineering bukan hanya tentang membuat sesuatu bekerja, tetapi juga memahami bagaimana setiap komponen saling terintegrasi untuk menghasilkan solusi yang bermanfaat.
-
----
-
-### About Me | Tentang Saya
-
-- 🎓 Computer Engineering Student at Universitas Brawijaya.
-- 🔌 Exploring IoT and Embedded Systems development.
-- ⚙️ Interested in electronics, sensors, and microcontroller-based systems.
-- 💻 Learning and developing firmware for embedded applications.
-- 🧪 Enjoy building prototypes and experimenting with hardware-software integration.
-- 🤝 Open to collaboration, engineering projects, and new learning opportunities.
+</div>
 
 ---
 
-### Technical Interests | Bidang yang Ditekuni
+## About Me
 
-| Area | Interests |
+Hi, I'm **Muhammad Faiz**, a Computer Engineering student at **Universitas Brawijaya, Indonesia**.
+
+I'm interested in developing technology that connects hardware and software, especially in **IoT, Embedded Systems, Electronics, and Digital Systems**. I enjoy learning through hands-on projects, experimenting with microcontrollers, integrating sensors, and developing practical engineering solutions.
+
+Saya memiliki ketertarikan pada pengembangan sistem berbasis hardware dan software, mulai dari elektronika, pemrograman mikrokontroler, hingga integrasi perangkat IoT.
+
+Currently, I'm focusing on:
+
+- Embedded Systems and Firmware Development
+- Internet of Things and Connected Devices
+- Electronics, Sensors, and Instrumentation
+- Digital Systems and FPGA Development
+- Hardware and Software Integration
+
+---
+
+## Skills & Tools
+
+### Programming Languages
+
+![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![VHDL](https://img.shields.io/badge/VHDL-543978?style=flat)
+
+### Tools & Platforms
+
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+![Fusion 360](https://img.shields.io/badge/Fusion_360-0696D7?style=flat&logo=autodesk&logoColor=white)
+![Vivado](https://img.shields.io/badge/Vivado-ED1C24?style=flat)
+
+### IoT & Communication
+
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat)
+![Blynk](https://img.shields.io/badge/Blynk-23C48E?style=flat)
+![Node-RED](https://img.shields.io/badge/Node--RED-8F0000?style=flat&logo=nodered&logoColor=white)
+![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=flat&logo=influxdb&logoColor=white)
+
+---
+
+## Currently Exploring
+
+- Advanced Embedded Systems
+- Firmware Optimization
+- IoT System Integration
+- Hardware Prototyping
+- Electronics and Instrumentation
+
+---
+
+## Main Interests
+
+| Embedded Systems | Internet of Things |
 |---|---|
-| Embedded Systems | Microcontrollers, Firmware Development |
-| Internet of Things | Wireless Communication, Connected Devices |
-| Electronics | Sensors, Actuators, Instrumentation |
-| Digital Systems | Digital Logic, FPGA, VHDL |
-| System Integration | Hardware-Software Integration |
+| Exploring microcontrollers, firmware development, sensor integration, and hardware-software interaction. | Developing connected devices, wireless communication, monitoring systems, and IoT applications. |
 
-### Technologies & Tools
-
-**Programming**
-- C / C++
-- Python
-- VHDL
-
-**Hardware & Embedded**
-- ESP32
-- Arduino
-- AVR Microcontrollers
-- FPGA
-- Sensors & Actuators
-
-**IoT & Communication**
-- MQTT
-- ESP-NOW
-- Blynk
-- Node-RED
-- InfluxDB
-
-**Development Tools**
-- Arduino IDE
-- Xilinx Vivado
-- Logisim
-- Autodesk Fusion 360
-- Git & GitHub
+| Electronics & Instrumentation | Digital Systems |
+|---|---|
+| Interested in electronic circuits, sensors, actuators, measurement, and hardware experimentation. | Learning digital logic design, sequential circuits, FPGA development, and VHDL. |
 
 ---
 
-### Selected Projects | Proyek
+## Featured Projects
 
-Some areas I've explored through academic and engineering projects:
+### BRECO — Brawijaya Smart Energy Conservation
 
-**IoT & Monitoring Systems**
-- Sensor-based monitoring and data acquisition.
-- Integration of ESP32 with IoT platforms.
-- Real-time data visualization and communication.
+IoT-based monitoring system integrating environmental sensors, energy monitoring, and connected devices for smarter energy management.
 
-**Embedded Systems & Firmware**
-- Microcontroller-based applications.
-- Wireless communication using ESP-NOW.
-- Hardware integration and embedded security experiments.
+### ESP32 Wireless Communication
 
-**Digital Systems**
-- Digital logic design and simulation.
-- FPGA development using VHDL and Xilinx Vivado.
-- Sequential logic, counters, and digital circuit implementation.
+Exploring ESP-NOW communication, embedded programming, and security implementation in microcontroller-based systems.
 
-**Electronics & Prototyping**
-- Sensor and actuator integration.
-- Electronic instrumentation.
-- Hardware prototyping and enclosure design.
+### Smart Parking System
+
+Exploring sensor-based vehicle detection and monitoring for smart parking applications.
+
+### Digital Systems & FPGA
+
+Digital logic design, circuit simulation, and hardware description using VHDL, Vivado, and Logisim.
 
 ---
 
-### Beyond Technology
+## GitHub Stats
 
-I also enjoy collaborating with others, sharing knowledge, and contributing to engineering activities.
+<div align="center">
 
-Through academic projects, laboratory activities, and organizational experiences, I'm continuously developing my technical, problem-solving, teamwork, and leadership skills.
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=itsmuhammadfaiz&show_icons=true&hide_border=true&theme=default)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=itsmuhammadfaiz&layout=compact&hide_border=true&theme=default)
+
+</div>
 
 ---
 
-### Let's Connect!
+## Let's Connect
 
-I'm always open to learning, collaborating, and building something meaningful.
+I'm always open to learning, collaborating, and exploring new ideas in engineering.
 
-- **GitHub:** [@itsmuhammadfaiz](https://github.com/itsmuhammadfaiz)
 - **LinkedIn:** [Muhammad Faiz](https://www.linkedin.com/in/muhammadfaiz-id/)
 - **Email:** [its.muhammad.faizz@gmail.com](mailto:its.muhammad.faizz@gmail.com)
+- **GitHub:** [@itsmuhammadfaiz](https://github.com/itsmuhammadfaiz)
 
----
+<div align="center">
 
-*Keep learning. Keep building. Keep experimenting.*
+*Keep Learning · Keep Building · Keep Experimenting*
+
+</div>
